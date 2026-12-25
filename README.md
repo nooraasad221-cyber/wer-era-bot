@@ -1,1 +1,0 @@
-# wer-era-bot
